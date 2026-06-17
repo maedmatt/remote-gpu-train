@@ -1,0 +1,13 @@
+{
+  "name": "remote-gpu-train",
+  "owner": {
+    "name": "Matteo Calabria"
+  },
+  "plugins": [
+    {
+      "name": "remote-gpu-train",
+      "source": "./skills/remote-gpu-train",
+      "description": "Run a long training job on a remote shared-GPU box so it survives disconnects, and keep your agent in the loop while it runs."
+    }
+  ]
+}
